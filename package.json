@@ -1,0 +1,17 @@
+{
+  "name": "ar-shoe-tryon",
+  "version": "1.0.0",
+  "description": "AR Shoe Try-On application using WebXR and MediaPipe",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server . -p 3000 -a 0.0.0.0 -o",
+    "start": "npx http-server . -p 3000 -a 0.0.0.0",
+    "serve": "npx http-server . -p 3000 -a 0.0.0.0"
+  },
+  "keywords": ["ar", "webxr", "mediapipe", "threejs", "shoe-tryon"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
